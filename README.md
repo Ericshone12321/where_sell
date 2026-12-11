@@ -2,6 +2,8 @@
 
 網際網路應用研究 期末專題。
 
+🔗 網站：https://ericshone12321.github.io/where_sell/
+
 想買的東西常常不是每家店都有，只好一家一家跑。這個網站能查附近哪些店有賣、還有沒有貨，也能把整份購物清單排成最少店家、最短路程的路線。
 
 > 店家、商品、庫存都是**模擬資料**，地圖也是虛構的城鎮。
@@ -59,15 +61,15 @@ node tools/gen-data.mjs data
 
 ## 架到 GitHub Pages
 
-1. 在 GitHub 建一個新的 repository（例如 `where-to-buy`），設為 Public。
+1. 在 GitHub 建一個新的 repository（例如 `where_sell`），設為 Public。
 2. 在這個資料夾執行：
    ```powershell
    git init
    git add .
    git commit -m "第一版"
    git branch -M main
-   git remote add origin https://github.com/你的帳號/where-to-buy.git
+   git remote add origin https://github.com/你的帳號/where_sell.git
    git push -u origin main
    ```
 3. 到 repository 的 **Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 `main`、資料夾選 `/ (root)`，按 Save。
-4. 等一到兩分鐘，網站就會出現在 `https://你的帳號.github.io/where-to-buy/`。
+4. 等一到兩分鐘，網站就會出現在 `https://你的帳號.github.io/where_sell/`。
