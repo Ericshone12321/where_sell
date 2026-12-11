@@ -272,6 +272,73 @@ button, input, select { font: inherit; color: inherit; }
 .net-table th, .net-table td { padding: 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
 .net-table th { color: var(--muted); font-weight: normal; }
 .net-log { font-size: 12px; color: var(--muted); margin-top: 8px; max-height: 140px; overflow-y: auto; }
+#tab-network h3:not(:first-of-type) { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 20px; }
+.text-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.text-input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.link.danger { color: var(--danger); font-size: 13px; }
+.history-actions { margin-top: 8px; justify-content: space-between; }
+
+/* 測試進度 */
+.progress { font-size: 13px; color: var(--muted); margin: 8px 0; }
+.progress .track { height: 8px; border-radius: 4px; background: var(--accent-soft); overflow: hidden; margin-bottom: 4px; }
+.progress .bar { height: 100%; width: 0; background: var(--accent); border-radius: 4px; transition: width 0.15s; }
+
+/* 測試結果 */
+.rating { border-radius: 10px; padding: 10px 12px; margin: 8px 0; border: 1px solid; }
+.rating p { margin: 4px 0 0; font-size: 13px; }
+.rating-head { font-weight: 700; font-size: 16px; }
+.rating.good { background: #f0fdf4; border-color: #bbf7d0; }
+.rating.fair { background: #fffbeb; border-color: #fde68a; }
+.rating.poor { background: #fef2f2; border-color: #fecaca; }
+
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 8px 0; }
+.tile { background: var(--bg); border-radius: 8px; padding: 8px 4px; text-align: center; }
+.tile b { display: block; font-size: 16px; font-variant-numeric: tabular-nums; }
+.tile span { font-size: 12px; color: var(--muted); }
+
+/* 穩定度折線圖 */
+.chart-wrap { position: relative; border: 1px solid var(--line); border-radius: 8px; padding: 8px 6px 2px; }
+.chart-title { font-size: 12px; color: var(--muted); margin: 0 0 2px 4px; }
+#monitorChart { width: 100%; height: auto; display: block; touch-action: none; }
+#monitorChart .grid { stroke: var(--line); stroke-width: 1; }
+#monitorChart .axis { font-size: 10px; fill: var(--muted); }
+#monitorChart .line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+#monitorChart .area { fill: var(--accent); opacity: 0.1; }
+#monitorChart .dot { fill: var(--accent); stroke: var(--card); stroke-width: 2; }
+#monitorChart .lost { fill: var(--danger); font-size: 12px; font-weight: 700; }
+#monitorChart .crosshair { stroke: var(--muted); stroke-width: 1; }
+.chart-tip {
+  position: absolute;
+  top: 6px;
+  transform: translateX(-50%);
+  background: var(--text);
+  color: #fff;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+}
+.chart-tip strong { font-size: 13px; }
+.chart-tip span { opacity: 0.8; }
+
+/* 頂部的連線品質標示 */
+.status.good .dot { background: var(--in); }
+.status.fair .dot { background: var(--low); }
+.status.poor .dot { background: var(--danger); }
+
+@media (max-width: 420px) {
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+}
 
 /* ---------- 地圖 SVG ---------- */
 .street { stroke: #ffffff; stroke-linecap: round; }

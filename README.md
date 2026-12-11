@@ -17,6 +17,9 @@
 | 🗺️ 地圖 | 用顏色標出有貨、少量、缺貨的店家；點地圖可以移動「你的位置」 |
 | 🛒 購物清單規劃 | 「少跑幾家店」或「總價最便宜」兩種模式，算出要去哪幾家店、走哪條路線 |
 | 🛍️ 網購備案 | 附近買不到的東西，直接附上蝦皮、露天、PChome 的搜尋連結 |
+| 🚦 連線品質測試 | 連測 20 次延遲，算出平均延遲、抖動、掉包率，再下載 2 MB 測試檔量下載速度，評為「順暢／普通／不穩」並給出使用建議 |
+| 📈 穩定度監測 | 每 2 秒測一次延遲，即時畫成折線圖，掉包的時間點標 ✕ |
+| 🗂️ 測試紀錄 | 每次測試都存下來（可標記「家裡 WiFi」「手機 4G」等），可匯出 CSV 放進報告比較 |
 | 📶 網路資訊 | 顯示連線類型、DNS/TCP/TLS 耗時、每個資料檔的請求時間與傳輸量，可以模擬伺服器延遲 |
 | ✈️ 離線可用 | 用 Service Worker 快取網頁和資料，斷網時也能打開，並提醒資料可能不是最新的 |
 
@@ -25,7 +28,8 @@
 - 純 HTML、CSS、JavaScript（ES Modules），不需要任何框架或安裝套件
 - 資料用 JSON 檔放在 `data/`，前端用 `fetch()` 讀取，模擬呼叫後端 API
 - 地圖用 SVG 自己畫，不依賴外部地圖服務
-- 瀏覽器 API：Fetch、Performance（Navigation／Resource Timing）、Network Information、Service Worker、Cache Storage、localStorage
+- 延遲用 Resource Timing 的 `responseStart - requestStart` 計算；抖動是相鄰兩次延遲差的平均；下載速度用串流讀取（Streams API）計時
+- 瀏覽器 API：Fetch、Streams、Performance（Navigation／Resource Timing）、Network Information、Service Worker、Cache Storage、localStorage
 
 ## 檔案結構
 
@@ -37,9 +41,11 @@ js/api.js           讀取資料、記錄請求耗時、離線備援
 js/map.js           SVG 地圖
 js/planner.js       購物路線規劃演算法
 js/network.js       網路資訊分頁
+js/nettest.js       連線品質測試、穩定度監測、測試紀錄
 js/util.js          距離、營業時間等小工具
 sw.js               Service Worker（離線快取）
 data/*.json         模擬的商品、店家、庫存資料
+nettest/            測速用的小檔案（ping.txt）與 2 MB 下載測試檔
 tools/gen-data.mjs  產生模擬資料的腳本
 ```
 

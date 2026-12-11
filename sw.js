@@ -1,5 +1,5 @@
 // Service Worker：網路優先，連不上時改用快取，讓網站離線也打得開
-const CACHE = "where-to-buy-v1";
+const CACHE = "where-to-buy-v2";
 const FILES = [
   "./",
   "index.html",
@@ -9,6 +9,7 @@ const FILES = [
   "js/map.js",
   "js/planner.js",
   "js/network.js",
+  "js/nettest.js",
   "js/util.js",
   "data/products.json",
   "data/stores.json",
@@ -30,6 +31,8 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  // 連線品質測試的檔案一定要走真正的網路，不經過 Service Worker
+  if (url.pathname.includes("/nettest/")) return;
 
   e.respondWith(
     // cache: "no-cache"：每次都向伺服器確認是否有新版（沒變的話只回 304，很省流量）

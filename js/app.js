@@ -3,6 +3,7 @@ import { loadAll, setFakeDelay } from "./api.js";
 import { createMap } from "./map.js";
 import { planTrip } from "./planner.js";
 import { renderConnection, renderNavigation, renderRequests } from "./network.js";
+import { initNetTest } from "./nettest.js";
 import {
   distance, formatDistance, walkMinutes, isOpen, hoursText,
   stockLevel, stockText, timeAgo, escapeHtml, onlineLinks,
@@ -23,6 +24,7 @@ const state = {
   user: JSON.parse(localStorage.getItem("whereToBuy.user") || "null") || DEFAULT_USER,
   cart: JSON.parse(localStorage.getItem("whereToBuy.cart") || "[]"),
   plan: null,
+  quality: null, // 最近一次連線品質結果
 };
 
 const save = () => {
@@ -245,10 +247,23 @@ function renderNetwork() {
 
 function updateOnline() {
   const el = $("#netStatus");
+  const q = navigator.onLine ? state.quality : null;
   el.classList.toggle("online", navigator.onLine);
   el.classList.toggle("offline", !navigator.onLine);
-  el.querySelector(".label").textContent = navigator.onLine ? "線上" : "離線中";
+  for (const lv of ["good", "fair", "poor"]) el.classList.toggle(lv, q?.level === lv);
+  el.querySelector(".label").textContent = !navigator.onLine
+    ? "離線中"
+    : q
+      ? `${q.label}${q.avg != null ? `・${Math.round(q.avg)} ms` : ""}`
+      : "線上";
+  el.title = q ? q.advice : "網路連線狀態";
   if (state.tab === "network") renderNetwork();
+}
+
+// 連線品質測試或監測有新結果時，更新右上角的狀態
+function onQuality(rating, avg) {
+  state.quality = { ...rating, avg };
+  updateOnline();
 }
 
 function showNotice(html) {
@@ -270,6 +285,7 @@ async function load(opts) {
 // ---------------- 事件綁定 ----------------
 
 function bindEvents() {
+  initNetTest({ onQuality });
   document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
 
   $("#q").addEventListener("input", (e) => {

@@ -77,7 +77,40 @@
 
       <!-- 網路資訊 -->
       <div class="tab-body" id="tab-network" hidden>
-        <p class="hint">這一頁用瀏覽器的 Performance API 與 Network Information API，顯示這個網站本身的連線與資料傳輸情況。</p>
+        <p class="hint">測量你現在的網路順不順，並顯示這個網站本身的連線與資料傳輸情況。</p>
+
+        <h3>連線品質測試</h3>
+        <div class="net-controls">
+          <input type="text" id="netLabel" class="text-input" placeholder="這次的網路，例如：家裡 WiFi" maxlength="20">
+          <button class="btn primary" id="runTest">▶ 開始測試</button>
+        </div>
+        <p class="hint">連續測 20 次延遲，再下載 2 MB 的測試檔，大約用掉 2 MB 流量。</p>
+        <div class="progress" id="testProgress" hidden><div class="track"><div class="bar"></div></div><span></span></div>
+        <div id="testResult"></div>
+
+        <h3>連線穩定度監測</h3>
+        <div class="net-controls">
+          <button class="btn" id="monitorBtn">▶ 開始監測</button>
+          <span class="hint">每 2 秒測一次延遲，圖上顯示最近 2 分鐘</span>
+        </div>
+        <div class="chart-wrap">
+          <div class="chart-title">延遲（ms），✕ 代表掉包</div>
+          <svg id="monitorChart" role="img" aria-label="延遲變化折線圖"></svg>
+          <div class="chart-tip" id="monitorTip" hidden></div>
+        </div>
+        <div id="monitorStats"></div>
+
+        <h3>測試紀錄</h3>
+        <div class="table-wrap">
+          <table class="net-table">
+            <thead><tr><th>時間</th><th>網路</th><th>類型</th><th>延遲</th><th>抖動</th><th>掉包</th><th>下載</th><th>評等</th></tr></thead>
+            <tbody id="historyTable"></tbody>
+          </table>
+        </div>
+        <div class="net-controls history-actions">
+          <button class="btn" id="exportCsv">⬇ 匯出 CSV（可貼進報告）</button>
+          <button class="link danger" id="clearHistory">清除紀錄</button>
+        </div>
 
         <h3>目前連線</h3>
         <dl class="kv" id="connInfo"></dl>
