@@ -1,0 +1,337 @@
+{
+  "categories": [
+    {
+      "id": "electronic",
+      "name": "電子材料",
+      "icon": "🔌"
+    },
+    {
+      "id": "stationery",
+      "name": "文具",
+      "icon": "✏️"
+    },
+    {
+      "id": "hardware",
+      "name": "五金工具",
+      "icon": "🔧"
+    },
+    {
+      "id": "3c",
+      "name": "3C 配件",
+      "icon": "🔋"
+    },
+    {
+      "id": "daily",
+      "name": "日用品",
+      "icon": "🧻"
+    },
+    {
+      "id": "health",
+      "name": "藥妝保健",
+      "icon": "🩹"
+    }
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "name": "Arduino Uno 開發板",
+      "category": "electronic",
+      "basePrice": 450,
+      "keywords": "arduino uno 開發板 單晶片"
+    },
+    {
+      "id": "p02",
+      "name": "ESP32 開發板",
+      "category": "electronic",
+      "basePrice": 280,
+      "keywords": "esp32 wifi 藍牙 開發板"
+    },
+    {
+      "id": "p03",
+      "name": "麵包板 830 孔",
+      "category": "electronic",
+      "basePrice": 60,
+      "keywords": "麵包板 breadboard"
+    },
+    {
+      "id": "p04",
+      "name": "杜邦線 公對公 40 條",
+      "category": "electronic",
+      "basePrice": 45,
+      "keywords": "杜邦線 跳線 jumper"
+    },
+    {
+      "id": "p05",
+      "name": "10kΩ 電阻 (20 入)",
+      "category": "electronic",
+      "basePrice": 20,
+      "keywords": "電阻 resistor 10k"
+    },
+    {
+      "id": "p06",
+      "name": "5mm LED 紅色 (10 入)",
+      "category": "electronic",
+      "basePrice": 25,
+      "keywords": "led 燈 紅"
+    },
+    {
+      "id": "p07",
+      "name": "LM7805 穩壓 IC",
+      "category": "electronic",
+      "basePrice": 15,
+      "keywords": "7805 穩壓 ic 電源"
+    },
+    {
+      "id": "p08",
+      "name": "HC-SR04 超音波感測器",
+      "category": "electronic",
+      "basePrice": 55,
+      "keywords": "超音波 感測器 sensor hc-sr04"
+    },
+    {
+      "id": "p09",
+      "name": "SG90 伺服馬達",
+      "category": "electronic",
+      "basePrice": 70,
+      "keywords": "伺服 馬達 servo sg90"
+    },
+    {
+      "id": "p10",
+      "name": "銲錫絲 0.8mm",
+      "category": "electronic",
+      "basePrice": 120,
+      "keywords": "銲錫 焊錫 solder"
+    },
+    {
+      "id": "p11",
+      "name": "自動鉛筆 0.5",
+      "category": "stationery",
+      "basePrice": 60,
+      "keywords": "鉛筆 自動筆"
+    },
+    {
+      "id": "p12",
+      "name": "原子筆 黑色",
+      "category": "stationery",
+      "basePrice": 15,
+      "keywords": "原子筆 筆 黑"
+    },
+    {
+      "id": "p13",
+      "name": "修正帶",
+      "category": "stationery",
+      "basePrice": 45,
+      "keywords": "修正帶 立可帶"
+    },
+    {
+      "id": "p14",
+      "name": "A4 影印紙 500 張",
+      "category": "stationery",
+      "basePrice": 130,
+      "keywords": "a4 紙 影印紙"
+    },
+    {
+      "id": "p15",
+      "name": "方格筆記本",
+      "category": "stationery",
+      "basePrice": 35,
+      "keywords": "筆記本 本子 方格"
+    },
+    {
+      "id": "p16",
+      "name": "螢光筆 (5 色)",
+      "category": "stationery",
+      "basePrice": 75,
+      "keywords": "螢光筆 畫重點"
+    },
+    {
+      "id": "p17",
+      "name": "釘書機",
+      "category": "stationery",
+      "basePrice": 90,
+      "keywords": "釘書機 訂書機"
+    },
+    {
+      "id": "p18",
+      "name": "便利貼",
+      "category": "stationery",
+      "basePrice": 30,
+      "keywords": "便利貼 memo"
+    },
+    {
+      "id": "p19",
+      "name": "精密螺絲起子組",
+      "category": "hardware",
+      "basePrice": 180,
+      "keywords": "螺絲起子 起子 工具"
+    },
+    {
+      "id": "p20",
+      "name": "電工膠帶",
+      "category": "hardware",
+      "basePrice": 25,
+      "keywords": "膠帶 絕緣 電火布"
+    },
+    {
+      "id": "p21",
+      "name": "熱熔膠槍",
+      "category": "hardware",
+      "basePrice": 150,
+      "keywords": "熱熔膠 膠槍"
+    },
+    {
+      "id": "p22",
+      "name": "熱熔膠條 (10 支)",
+      "category": "hardware",
+      "basePrice": 40,
+      "keywords": "熱熔膠 膠條"
+    },
+    {
+      "id": "p23",
+      "name": "尖嘴鉗",
+      "category": "hardware",
+      "basePrice": 160,
+      "keywords": "鉗子 尖嘴鉗"
+    },
+    {
+      "id": "p24",
+      "name": "AB 膠",
+      "category": "hardware",
+      "basePrice": 65,
+      "keywords": "ab膠 黏著劑 膠水"
+    },
+    {
+      "id": "p25",
+      "name": "束線帶 (100 入)",
+      "category": "hardware",
+      "basePrice": 50,
+      "keywords": "束線帶 紮帶"
+    },
+    {
+      "id": "p26",
+      "name": "電烙鐵 30W",
+      "category": "hardware",
+      "basePrice": 250,
+      "keywords": "烙鐵 焊接 銲接"
+    },
+    {
+      "id": "p27",
+      "name": "USB-C 充電線 1m",
+      "category": "3c",
+      "basePrice": 150,
+      "keywords": "usb type-c 充電線 傳輸線"
+    },
+    {
+      "id": "p28",
+      "name": "行動電源 10000mAh",
+      "category": "3c",
+      "basePrice": 590,
+      "keywords": "行動電源 充電寶"
+    },
+    {
+      "id": "p29",
+      "name": "HDMI 線 1.5m",
+      "category": "3c",
+      "basePrice": 180,
+      "keywords": "hdmi 線 螢幕"
+    },
+    {
+      "id": "p30",
+      "name": "隨身碟 64GB",
+      "category": "3c",
+      "basePrice": 220,
+      "keywords": "隨身碟 usb 碟"
+    },
+    {
+      "id": "p31",
+      "name": "有線耳機",
+      "category": "3c",
+      "basePrice": 250,
+      "keywords": "耳機"
+    },
+    {
+      "id": "p32",
+      "name": "無線滑鼠",
+      "category": "3c",
+      "basePrice": 350,
+      "keywords": "滑鼠 mouse"
+    },
+    {
+      "id": "p33",
+      "name": "衛生紙 (12 包)",
+      "category": "daily",
+      "basePrice": 160,
+      "keywords": "衛生紙 面紙"
+    },
+    {
+      "id": "p34",
+      "name": "洗衣精 2L",
+      "category": "daily",
+      "basePrice": 150,
+      "keywords": "洗衣精 洗衣"
+    },
+    {
+      "id": "p35",
+      "name": "垃圾袋 (中)",
+      "category": "daily",
+      "basePrice": 50,
+      "keywords": "垃圾袋"
+    },
+    {
+      "id": "p36",
+      "name": "折疊傘",
+      "category": "daily",
+      "basePrice": 199,
+      "keywords": "雨傘 傘"
+    },
+    {
+      "id": "p37",
+      "name": "AA 乾電池 (4 入)",
+      "category": "daily",
+      "basePrice": 60,
+      "keywords": "電池 3號 aa"
+    },
+    {
+      "id": "p38",
+      "name": "延長線 4 孔",
+      "category": "daily",
+      "basePrice": 280,
+      "keywords": "延長線 插座"
+    },
+    {
+      "id": "p39",
+      "name": "OK 繃 (20 片)",
+      "category": "health",
+      "basePrice": 40,
+      "keywords": "ok繃 繃帶 傷口"
+    },
+    {
+      "id": "p40",
+      "name": "口罩 (50 入)",
+      "category": "health",
+      "basePrice": 120,
+      "keywords": "口罩 醫療"
+    },
+    {
+      "id": "p41",
+      "name": "酒精乾洗手",
+      "category": "health",
+      "basePrice": 80,
+      "keywords": "酒精 乾洗手 消毒"
+    },
+    {
+      "id": "p42",
+      "name": "防曬乳",
+      "category": "health",
+      "basePrice": 320,
+      "keywords": "防曬"
+    },
+    {
+      "id": "p43",
+      "name": "護唇膏",
+      "category": "health",
+      "basePrice": 99,
+      "keywords": "護唇膏 唇膏"
+    }
+  ]
+}

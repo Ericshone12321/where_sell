@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>哪裡有賣？附近店家庫存查詢</title>
+  <meta name="description" content="查詢附近哪間店有賣你要的東西，並規劃最少店家的購物路線（模擬資料）。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">📍</span>
+      <div>
+        <h1>哪裡有賣？</h1>
+        <p class="tagline">找東西不用一家一家跑</p>
+      </div>
+    </div>
+    <div class="status" id="netStatus" title="網路連線狀態">
+      <span class="dot"></span><span class="label">檢查中…</span>
+    </div>
+  </header>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <main class="layout">
+    <section class="panel">
+      <nav class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="search" aria-selected="true">🔍 查詢商品</button>
+        <button role="tab" class="tab" data-tab="list" aria-selected="false">🛒 購物清單 <span class="badge" id="listCount">0</span></button>
+        <button role="tab" class="tab" data-tab="network" aria-selected="false">📶 網路資訊</button>
+      </nav>
+
+      <!-- 查詢商品 -->
+      <div class="tab-body" id="tab-search">
+        <div class="search">
+          <input type="search" id="q" placeholder="輸入商品名稱，例如：Arduino、電池、修正帶" autocomplete="off">
+        </div>
+        <div class="chips" id="categories"></div>
+
+        <div id="productList" class="product-list"></div>
+
+        <div id="productDetail" class="detail" hidden>
+          <button class="link back" id="backToList">← 回到商品列表</button>
+          <h2 id="detailName"></h2>
+          <div class="detail-actions">
+            <button class="btn primary" id="addToList">＋ 加入購物清單</button>
+            <label class="check"><input type="checkbox" id="openOnly"> 只看營業中</label>
+            <label class="sort">排序
+              <select id="sortBy">
+                <option value="distance">距離最近</option>
+                <option value="price">價格最低</option>
+              </select>
+            </label>
+          </div>
+          <ul class="store-list" id="storeList"></ul>
+          <div class="online" id="onlineLinks"></div>
+        </div>
+      </div>
+
+      <!-- 購物清單 -->
+      <div class="tab-body" id="tab-list" hidden>
+        <p class="hint">把要買的東西加進來，系統會幫你找出要跑哪幾家店。</p>
+        <ul class="cart" id="cart"></ul>
+        <div class="plan-options">
+          <label>規劃方式
+            <select id="planMode">
+              <option value="fewest">少跑幾家店</option>
+              <option value="cheapest">總價最便宜</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="planOpenOnly" checked> 只考慮營業中的店</label>
+        </div>
+        <button class="btn primary wide" id="planBtn">🧭 幫我規劃路線</button>
+        <div id="planResult"></div>
+      </div>
+
+      <!-- 網路資訊 -->
+      <div class="tab-body" id="tab-network" hidden>
+        <p class="hint">這一頁用瀏覽器的 Performance API 與 Network Information API，顯示這個網站本身的連線與資料傳輸情況。</p>
+
+        <h3>目前連線</h3>
+        <dl class="kv" id="connInfo"></dl>
+
+        <h3>網頁載入過程</h3>
+        <dl class="kv" id="navInfo"></dl>
+
+        <h3>資料 API 請求</h3>
+        <div class="net-controls">
+          <label>模擬伺服器延遲
+            <select id="fakeDelay">
+              <option value="0">無</option>
+              <option value="300">300 ms</option>
+              <option value="1000">1 秒</option>
+              <option value="3000">3 秒</option>
+            </select>
+          </label>
+          <button class="btn" id="reloadData">🔄 重新抓取資料</button>
+        </div>
+        <div class="table-wrap">
+          <table class="net-table">
+            <thead><tr><th>檔案</th><th>協定</th><th>耗時</th><th>傳輸量</th><th>來源</th></tr></thead>
+            <tbody id="netTable"></tbody>
+          </table>
+        </div>
+        <ul class="net-log" id="netLog"></ul>
+      </div>
+    </section>
+
+    <section class="map-wrap">
+      <div class="map-head">
+        <span>🗺️ 地圖（模擬城鎮）</span>
+        <span class="map-tip">點地圖可以移動「你的位置」</span>
+      </div>
+      <svg id="map" viewBox="0 0 1000 700" role="img" aria-label="店家地圖"></svg>
+      <div class="legend">
+        <span><i class="pin in"></i>有貨</span>
+        <span><i class="pin low"></i>少量</span>
+        <span><i class="pin out"></i>缺貨／沒賣</span>
+        <span><i class="pin you"></i>你的位置</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    網際網路應用研究 期末專題 · 店家與庫存皆為模擬資料
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

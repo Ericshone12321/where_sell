@@ -1,0 +1,504 @@
+{
+  "updatedAt": "2026-12-11T09:00:00+08:00",
+  "stores": {
+    "s01": {
+      "lastChecked": "2026-12-10T20:42:00.000Z",
+      "items": {
+        "p01": {
+          "price": 480,
+          "stock": 40
+        },
+        "p02": {
+          "price": 260,
+          "stock": 35
+        },
+        "p03": {
+          "price": 55,
+          "stock": 21
+        },
+        "p04": {
+          "price": 40,
+          "stock": 0
+        },
+        "p05": {
+          "price": 20,
+          "stock": 1
+        },
+        "p06": {
+          "price": 20,
+          "stock": 0
+        },
+        "p07": {
+          "price": 15,
+          "stock": 21
+        },
+        "p08": {
+          "price": 55,
+          "stock": 3
+        },
+        "p09": {
+          "price": 65,
+          "stock": 12
+        },
+        "p10": {
+          "price": 115,
+          "stock": 33
+        },
+        "p19": {
+          "price": 155,
+          "stock": 20
+        },
+        "p20": {
+          "price": 25,
+          "stock": 2
+        },
+        "p23": {
+          "price": 150,
+          "stock": 0
+        },
+        "p25": {
+          "price": 50,
+          "stock": 15
+        }
+      }
+    },
+    "s02": {
+      "lastChecked": "2026-12-11T00:28:00.000Z",
+      "items": {
+        "p01": {
+          "price": 490,
+          "stock": 17
+        },
+        "p02": {
+          "price": 255,
+          "stock": 2
+        },
+        "p04": {
+          "price": 45,
+          "stock": 39
+        },
+        "p06": {
+          "price": 30,
+          "stock": 1
+        },
+        "p08": {
+          "price": 65,
+          "stock": 29
+        },
+        "p09": {
+          "price": 70,
+          "stock": 3
+        },
+        "p10": {
+          "price": 135,
+          "stock": 1
+        },
+        "p30": {
+          "price": 240,
+          "stock": 27
+        },
+        "p32": {
+          "price": 315,
+          "stock": 22
+        }
+      }
+    },
+    "s03": {
+      "lastChecked": "2026-12-10T20:20:00.000Z",
+      "items": {
+        "p01": {
+          "price": 505,
+          "stock": 1
+        },
+        "p02": {
+          "price": 365,
+          "stock": 26
+        },
+        "p03": {
+          "price": 65,
+          "stock": 3
+        },
+        "p04": {
+          "price": 50,
+          "stock": 29
+        },
+        "p07": {
+          "price": 15,
+          "stock": 24
+        },
+        "p08": {
+          "price": 70,
+          "stock": 0
+        },
+        "p09": {
+          "price": 90,
+          "stock": 36
+        },
+        "p20": {
+          "price": 30,
+          "stock": 39
+        },
+        "p21": {
+          "price": 200,
+          "stock": 0
+        },
+        "p22": {
+          "price": 50,
+          "stock": 14
+        },
+        "p23": {
+          "price": 170,
+          "stock": 11
+        },
+        "p24": {
+          "price": 70,
+          "stock": 33
+        },
+        "p25": {
+          "price": 60,
+          "stock": 0
+        },
+        "p26": {
+          "price": 265,
+          "stock": 35
+        }
+      }
+    },
+    "s04": {
+      "lastChecked": "2026-12-11T00:17:00.000Z",
+      "items": {
+        "p19": {
+          "price": 165,
+          "stock": 18
+        },
+        "p20": {
+          "price": 20,
+          "stock": 5
+        },
+        "p21": {
+          "price": 145,
+          "stock": 0
+        },
+        "p22": {
+          "price": 40,
+          "stock": 0
+        },
+        "p23": {
+          "price": 155,
+          "stock": 1
+        },
+        "p24": {
+          "price": 60,
+          "stock": 38
+        },
+        "p25": {
+          "price": 40,
+          "stock": 0
+        },
+        "p26": {
+          "price": 230,
+          "stock": 0
+        },
+        "p33": {
+          "price": 140,
+          "stock": 18
+        },
+        "p34": {
+          "price": 130,
+          "stock": 0
+        },
+        "p36": {
+          "price": 185,
+          "stock": 0
+        }
+      }
+    },
+    "s05": {
+      "lastChecked": "2026-12-10T22:40:00.000Z",
+      "items": {
+        "p03": {
+          "price": 60,
+          "stock": 0
+        },
+        "p11": {
+          "price": 60,
+          "stock": 38
+        },
+        "p12": {
+          "price": 10,
+          "stock": 0
+        },
+        "p13": {
+          "price": 40,
+          "stock": 0
+        },
+        "p14": {
+          "price": 110,
+          "stock": 0
+        },
+        "p15": {
+          "price": 35,
+          "stock": 20
+        },
+        "p16": {
+          "price": 75,
+          "stock": 14
+        },
+        "p17": {
+          "price": 80,
+          "stock": 16
+        },
+        "p18": {
+          "price": 30,
+          "stock": 1
+        }
+      }
+    },
+    "s06": {
+      "lastChecked": "2026-12-10T23:32:00.000Z",
+      "items": {
+        "p11": {
+          "price": 50,
+          "stock": 29
+        },
+        "p13": {
+          "price": 40,
+          "stock": 2
+        },
+        "p14": {
+          "price": 110,
+          "stock": 3
+        },
+        "p15": {
+          "price": 30,
+          "stock": 3
+        },
+        "p16": {
+          "price": 65,
+          "stock": 5
+        },
+        "p17": {
+          "price": 80,
+          "stock": 0
+        },
+        "p27": {
+          "price": 115,
+          "stock": 3
+        },
+        "p31": {
+          "price": 240,
+          "stock": 3
+        }
+      }
+    },
+    "s07": {
+      "lastChecked": "2026-12-10T22:20:00.000Z",
+      "items": {
+        "p12": {
+          "price": 15,
+          "stock": 42
+        },
+        "p15": {
+          "price": 35,
+          "stock": 37
+        },
+        "p16": {
+          "price": 70,
+          "stock": 41
+        },
+        "p17": {
+          "price": 85,
+          "stock": 28
+        },
+        "p33": {
+          "price": 155,
+          "stock": 17
+        },
+        "p34": {
+          "price": 150,
+          "stock": 0
+        },
+        "p35": {
+          "price": 55,
+          "stock": 18
+        },
+        "p36": {
+          "price": 230,
+          "stock": 1
+        },
+        "p37": {
+          "price": 70,
+          "stock": 37
+        },
+        "p38": {
+          "price": 320,
+          "stock": 6
+        },
+        "p41": {
+          "price": 85,
+          "stock": 0
+        }
+      }
+    },
+    "s08": {
+      "lastChecked": "2026-12-10T20:56:00.000Z",
+      "items": {
+        "p35": {
+          "price": 50,
+          "stock": 41
+        },
+        "p36": {
+          "price": 225,
+          "stock": 33
+        },
+        "p37": {
+          "price": 65,
+          "stock": 2
+        },
+        "p39": {
+          "price": 45,
+          "stock": 1
+        },
+        "p40": {
+          "price": 130,
+          "stock": 0
+        },
+        "p41": {
+          "price": 85,
+          "stock": 2
+        },
+        "p42": {
+          "price": 385,
+          "stock": 12
+        },
+        "p43": {
+          "price": 105,
+          "stock": 16
+        }
+      }
+    },
+    "s09": {
+      "lastChecked": "2026-12-10T22:59:00.000Z",
+      "items": {
+        "p01": {
+          "price": 475,
+          "stock": 0
+        },
+        "p27": {
+          "price": 155,
+          "stock": 20
+        },
+        "p28": {
+          "price": 615,
+          "stock": 0
+        },
+        "p29": {
+          "price": 185,
+          "stock": 0
+        },
+        "p30": {
+          "price": 215,
+          "stock": 30
+        },
+        "p31": {
+          "price": 270,
+          "stock": 6
+        },
+        "p32": {
+          "price": 330,
+          "stock": 4
+        },
+        "p37": {
+          "price": 65,
+          "stock": 9
+        }
+      }
+    },
+    "s10": {
+      "lastChecked": "2026-12-10T20:29:00.000Z",
+      "items": {
+        "p12": {
+          "price": 20,
+          "stock": 34
+        },
+        "p18": {
+          "price": 35,
+          "stock": 34
+        },
+        "p27": {
+          "price": 190,
+          "stock": 43
+        },
+        "p33": {
+          "price": 195,
+          "stock": 2
+        },
+        "p36": {
+          "price": 240,
+          "stock": 17
+        },
+        "p37": {
+          "price": 75,
+          "stock": 42
+        },
+        "p39": {
+          "price": 50,
+          "stock": 1
+        },
+        "p40": {
+          "price": 170,
+          "stock": 3
+        },
+        "p41": {
+          "price": 105,
+          "stock": 20
+        }
+      }
+    },
+    "s11": {
+      "lastChecked": "2026-12-10T22:02:00.000Z",
+      "items": {
+        "p14": {
+          "price": 100,
+          "stock": 16
+        },
+        "p17": {
+          "price": 75,
+          "stock": 38
+        },
+        "p23": {
+          "price": 125,
+          "stock": 0
+        },
+        "p27": {
+          "price": 120,
+          "stock": 8
+        },
+        "p30": {
+          "price": 170,
+          "stock": 20
+        },
+        "p34": {
+          "price": 125,
+          "stock": 24
+        },
+        "p35": {
+          "price": 40,
+          "stock": 0
+        },
+        "p36": {
+          "price": 170,
+          "stock": 0
+        },
+        "p37": {
+          "price": 55,
+          "stock": 32
+        },
+        "p38": {
+          "price": 205,
+          "stock": 1
+        }
+      }
+    }
+  }
+}
